@@ -1,0 +1,5 @@
+/Users/keert/Documents/projects/issue-tracker/server/src/main/java/com/example/issue/Application.java
+/Users/keert/Documents/projects/issue-tracker/server/src/main/java/com/example/issue/model/Issue.java
+/Users/keert/Documents/projects/issue-tracker/server/src/main/java/com/example/issue/repo/IssueRepository.java
+/Users/keert/Documents/projects/issue-tracker/server/src/main/java/com/example/issue/service/IssueService.java
+/Users/keert/Documents/projects/issue-tracker/server/src/main/java/com/example/issue/web/IssueController.java
